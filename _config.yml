@@ -4,7 +4,7 @@ github: https://github.com/seblawson11
 about: personal website.
 author: Seb Lawson
 google_analytics: UA-XXXXXXXX-Y
-avatar_url:
+avatar_url: /static/img/profile-img.jpg
 email_address: seblawson11@gmail.com
 
 enableTags: true
