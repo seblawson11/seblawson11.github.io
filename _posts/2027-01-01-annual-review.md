@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "2026 Review of the Year"
-date:   2027-01-01
+date:   2026-01-01
 categories: [annual-review]
 ---
 
